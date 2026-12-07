@@ -1,0 +1,4 @@
+numpy
+torch
+gensim
+scikit-learn
